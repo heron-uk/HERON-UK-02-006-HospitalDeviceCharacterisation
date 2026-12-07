@@ -9,7 +9,7 @@ assertNumeric(min_cell_count)
 
 # Define analysis settings -----
 results_folder <- here("results")
-study_period <- c(as.Date(NA), as.Date(NA))
+study_period <- c(as.Date("2008-01-01"), as.Date(NA))
 
 # Initialise list to store results as we go -----
 results <- list()
@@ -17,8 +17,6 @@ results <- list()
 # Create a log file ----
 createLogFile(logFile = file.path(results_folder, "log_{date}_{time}"))
 logMessage("LOG CREATED")
-
-# CDM modifications -----
 
 # CDM summary -----
 results[["snapshot"]] <- summariseOmopSnapshot(cdm)
